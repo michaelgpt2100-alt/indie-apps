@@ -1,0 +1,251 @@
+{
+  "version": "2026.2",
+  "updatedAt": "2026-12-26",
+  "cards": [
+    {
+      "id": "amex-bcp",
+      "name": "Blue Cash Preferred",
+      "issuer": "American Express",
+      "network": "AMEX",
+      "annualFee": 95,
+      "pointValueCents": 1.0,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Groceries": 6.0,
+        "Streaming": 6.0,
+        "Transit": 3.0,
+        "Gas & EV": 3.0
+      },
+      "perkNote": "6% at US supermarkets (up to $6k/yr) & select US streaming.",
+      "accentHex": "006FCF",
+      "isInWallet": true
+    },
+    {
+      "id": "amex-gold",
+      "name": "Amex Gold",
+      "issuer": "American Express",
+      "network": "AMEX",
+      "annualFee": 325,
+      "pointValueCents": 1.6,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Dining": 4.0,
+        "Groceries": 4.0,
+        "Travel": 3.0
+      },
+      "perkNote": "4X MR points at restaurants worldwide & US supermarkets + Uber/Resy credits.",
+      "accentHex": "B88924",
+      "isInWallet": true
+    },
+    {
+      "id": "chase-csp",
+      "name": "Sapphire Preferred",
+      "issuer": "Chase",
+      "network": "VISA",
+      "annualFee": 95,
+      "pointValueCents": 1.5,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Dining": 3.0,
+        "Streaming": 3.0,
+        "Travel": 2.0,
+        "Transit": 2.0
+      },
+      "perkNote": "Primary rental car CDW + 1:1 Hyatt/United transfers (1.5¢+ value).",
+      "accentHex": "114B9F",
+      "isInWallet": true
+    },
+    {
+      "id": "chase-cfu",
+      "name": "Freedom Unlimited",
+      "issuer": "Chase",
+      "network": "VISA",
+      "annualFee": 0,
+      "pointValueCents": 1.25,
+      "baseRate": 1.5,
+      "bonusRates": {
+        "Dining": 3.0,
+        "Drugstores": 3.0
+      },
+      "perkNote": "Zero annual fee catch-all: 1.5% base + 3% dining & drugstores.",
+      "accentHex": "1C355E",
+      "isInWallet": true
+    },
+    {
+      "id": "apple-card",
+      "name": "Apple Card",
+      "issuer": "Goldman Sachs",
+      "network": "MASTERCARD",
+      "annualFee": 0,
+      "pointValueCents": 1.0,
+      "baseRate": 2.0,
+      "bonusRates": {
+        "Online": 2.0,
+        "Drugstores": 3.0
+      },
+      "perkNote": "2% Daily Cash via Apple Pay everywhere; 3% at Walgreens, Uber & Apple.",
+      "accentHex": "4B4C52",
+      "isInWallet": true
+    },
+    {
+      "id": "bilt-mastercard",
+      "name": "Bilt Mastercard",
+      "issuer": "Bilt",
+      "network": "MASTERCARD",
+      "annualFee": 0,
+      "pointValueCents": 1.6,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Rent": 1.0,
+        "Dining": 3.0,
+        "Travel": 2.0
+      },
+      "perkNote": "Earn 1X transferable points on rent with $0 fee (min 5 tx/statement).",
+      "accentHex": "19191D",
+      "isInWallet": true
+    },
+    {
+      "id": "citi-custom-cash",
+      "name": "Citi Custom Cash",
+      "issuer": "Citi",
+      "network": "MASTERCARD",
+      "annualFee": 0,
+      "pointValueCents": 1.0,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Gas & EV": 5.0
+      },
+      "perkNote": "5% cash back on your highest eligible category up to $500/billing cycle.",
+      "accentHex": "004687",
+      "isInWallet": false
+    },
+    {
+      "id": "citi-double-cash",
+      "name": "Citi Double Cash",
+      "issuer": "Citi",
+      "network": "MASTERCARD",
+      "annualFee": 0,
+      "pointValueCents": 1.0,
+      "baseRate": 2.0,
+      "bonusRates": {},
+      "perkNote": "Flat 2% cash back on every single purchase (1% buy + 1% pay).",
+      "accentHex": "2A6F97",
+      "isInWallet": false
+    },
+    {
+      "id": "amazon-prime-visa",
+      "name": "Prime Visa",
+      "issuer": "Chase",
+      "network": "VISA",
+      "annualFee": 0,
+      "pointValueCents": 1.0,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Online": 5.0,
+        "Groceries": 5.0,
+        "Dining": 2.0,
+        "Gas & EV": 2.0
+      },
+      "perkNote": "5% back at Amazon.com & Whole Foods Market with Prime.",
+      "accentHex": "232F3E",
+      "isInWallet": false
+    },
+    {
+      "id": "capone-venture-x",
+      "name": "Venture X",
+      "issuer": "Capital One",
+      "network": "VISA",
+      "annualFee": 395,
+      "pointValueCents": 1.5,
+      "baseRate": 2.0,
+      "bonusRates": {
+        "Travel": 5.0
+      },
+      "perkNote": "2X miles on everything + $300 annual travel credit + lounge access.",
+      "accentHex": "1F2937",
+      "isInWallet": false
+    },
+    {
+      "id": "capone-savor",
+      "name": "Capital One Savor",
+      "issuer": "Capital One",
+      "network": "MASTERCARD",
+      "annualFee": 0,
+      "pointValueCents": 1.0,
+      "baseRate": 1.0,
+      "bonusRates": {
+        "Dining": 3.0,
+        "Groceries": 3.0,
+        "Streaming": 3.0
+      },
+      "perkNote": "$0 annual fee, no foreign transaction fee, 3% dining/groceries/streaming.",
+      "accentHex": "9B2C2C",
+      "isInWallet": false
+    }
+  ],
+  "perks": [
+    {
+      "id": "gold-uber",
+      "cardId": "amex-gold",
+      "cardName": "Amex Gold",
+      "title": "Uber Cash Credit",
+      "amount": 10,
+      "cadence": "Monthly",
+      "isUsed": false
+    },
+    {
+      "id": "gold-dining",
+      "cardId": "amex-gold",
+      "cardName": "Amex Gold",
+      "title": "Dining Credit (Grubhub/Five Guys)",
+      "amount": 10,
+      "cadence": "Monthly",
+      "isUsed": false
+    },
+    {
+      "id": "gold-dunkin",
+      "cardId": "amex-gold",
+      "cardName": "Amex Gold",
+      "title": "Dunkin' Credit",
+      "amount": 7,
+      "cadence": "Monthly",
+      "isUsed": false
+    },
+    {
+      "id": "gold-resy",
+      "cardId": "amex-gold",
+      "cardName": "Amex Gold",
+      "title": "Resy Restaurant Credit",
+      "amount": 50,
+      "cadence": "Semi-Annual",
+      "isUsed": false
+    },
+    {
+      "id": "csp-hotel",
+      "cardId": "chase-csp",
+      "cardName": "Sapphire Preferred",
+      "title": "Chase Travel Hotel Credit",
+      "amount": 50,
+      "cadence": "Annual",
+      "isUsed": false
+    },
+    {
+      "id": "bcp-disney",
+      "cardId": "amex-bcp",
+      "cardName": "Blue Cash Preferred",
+      "title": "Disney Bundle Credit",
+      "amount": 7,
+      "cadence": "Monthly",
+      "isUsed": false
+    },
+    {
+      "id": "vx-travel",
+      "cardId": "capone-venture-x",
+      "cardName": "Venture X",
+      "title": "Capital One Travel Credit",
+      "amount": 300,
+      "cadence": "Annual",
+      "isUsed": false
+    }
+  ]
+}
